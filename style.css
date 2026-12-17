@@ -1,0 +1,21 @@
+/* =====================================
+   THE WORST WEBSITE EVER!!!
+===================================== */
+* {box-sizing: border-box;}
+
+body {font-family: "Comic Sans MS", cursive;
+    text-align: center;
+    overflow-x: hidden;}
+
+h1 {
+    font-size: 48px;
+    color: yellow;
+    background-color: purple;
+    text-shadow: 4px 4px red;
+}
+
+h2 {
+    color: lime;
+    background-color: blue;
+    font-size: 32px;
+}
